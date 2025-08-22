@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fototortosa - Fotografía Elegante</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Fototortosa</h1>
+        <p>Fotografía elegante y profesional</p>
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#servicios">Servicios</a>
+            <a href="#galeria">Galería</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <section id="inicio">
+        <h2>Bienvenidos</h2>
+        <p>Fotografía profesional de Boudoir, Eventos Privados y Proyectos en Centros de Día.</p>
+    </section>
+
+    <section id="servicios">
+        <h2>Servicios</h2>
+        <div class="servicios-grid">
+            <div class="servicio">
+                <h3>Boudoir</h3>
+                <p>Sesiones íntimas, elegantes y profesionales.</p>
+            </div>
+            <div class="servicio">
+                <h3>Eventos Privados</h3>
+                <p>Captura los momentos especiales con estilo.</p>
+            </div>
+            <div class="servicio">
+                <h3>Proyectos en Centros de Día</h3>
+                <p>Fotografía adaptada para personas mayores y con movilidad reducida.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="galeria">
+        <h2>Galería</h2>
+        <div class="masonry">
+            <img src="imagenes/ejemplo1.jpg" alt="Galería 1">
+            <img src="imagenes/ejemplo2.jpg" alt="Galería 2">
+            <img src="imagenes/ejemplo3.jpg" alt="Galería 3">
+            <img src="imagenes/ejemplo4.jpg" alt="Galería 4">
+        </div>
+    </section>
+
+    <section id="contacto">
+        <h2>Contacto</h2>
+        <p>WhatsApp: <a href="https://wa.me/34643896547">643896547</a></p>
+        <p>Email: <a href="mailto:fototortosa@gmail.com">fototortosa@gmail.com</a></p>
+        <form name="contact" method="POST" data-netlify="true">
+            <input type="hidden" name="form-name" value="contact">
+            <label>Nombre: <input type="text" name="nombre" required></label>
+            <label>Email: <input type="email" name="email" required></label>
+            <label>Mensaje: <textarea name="mensaje" required></textarea></label>
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>Síguenos en <a href="#">Facebook</a> y <a href="#">Instagram</a></p>
+    </footer>
+</body>
+</html>
+/* style.css */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #fdfdfd;
+    color: #333;
+}
+
+header {
+    background-color: #fff;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5em;
+    color: #111;
+}
+
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #555;
+    font-weight: bold;
+}
+
+section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.servicios-grid {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.servicio {
+    background-color: #fff;
+    padding: 20px;
+    width: 250px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.masonry {
+    column-count: 3;
+    column-gap: 15px;
+}
+
+.masonry img {
+    width: 100%;
+    display: block;
+    margin-bottom: 15px;
+    border-radius: 8px;
+}
+
+form {
+    max-width: 400px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input, textarea {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    width: 100%;
+}
+
+button {
+    padding: 10px;
+    background-color: #333;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #555;
+}
+
+footer {
+    background-color: #f8f8f8;
+    padding: 20px;
+    text-align: center;
+}
